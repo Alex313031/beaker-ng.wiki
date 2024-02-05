@@ -1,1 +1,1 @@
-Welcome to the beaker-ng wiki!
+Welcome to the beaker wiki!
